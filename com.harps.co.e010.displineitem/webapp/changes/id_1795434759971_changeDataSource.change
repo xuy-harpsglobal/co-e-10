@@ -1,0 +1,23 @@
+{
+  "fileName": "id_1795434759971_changeDataSource",
+  "namespace": "apps/fin.ma.glview.display.av2/appVariants/customer.com.harps.co.e010.displineitem/changes",
+  "layer": "CUSTOMER_BASE",
+  "fileType": "change",
+  "creation": "2026-11-23T11:52:39.971Z",
+  "packageName": "$TMP",
+  "reference": "customer.com.harps.co.e010.displineitem",
+  "support": {
+    "generator": "@sap-ux/adp-tooling"
+  },
+  "changeType": "appdescr_app_changeDataSource",
+  "content": {
+    "dataSourceId": "mainService",
+    "entityPropertyChange": [
+      {
+        "propertyPath": "uri",
+        "operation": "UPDATE",
+        "propertyValue": "/sap/opu/odata/sap/ZFAC_FLV_GL_ACCOUNT_LINE_ITEMS_SRV/"
+      }
+    ]
+  }
+}
